@@ -1,36 +1,83 @@
-<h1 align="center">Hi, I'm Rashmitha Yadav 👋</h1>
+<div align="center">
 
-<h3 align="center">CSE Student | Aspiring AI & Software Engineer</h3>
+<img src="./banner.svg" width="100%" alt="Rashmitha Yadav, CSE (AIML) student and aspiring AI and software engineer">
 
-<p align="center">
-I enjoy building web applications, and I'm currently learning
-Python and machine learning.
-</p>
+*I build web applications that solve everyday problems,<br>and I'm growing my skills in Python and machine learning.*
+
+[![Live Project](https://img.shields.io/badge/Live_Project-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://civic-voice-coral-eta.vercel.app/)
+<!-- Add your links, then move these two lines outside the comment markers
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://linkedin.com/in/YOUR-ID)
+[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+-->
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Studying Computer Science Engineering (AI &amp; ML)
+- 💻 Building full stack web applications
+- 🤖 Exploring artificial intelligence and machine learning
+- 🤝 Open to collaborating and learning with others
 
 ---
 
 ## 🚀 Featured Project
 
-### 🌍 CivicVoice
+### [CivicVoice](https://github.com/rashmithayadav-26/CivicVoice)
 
 A civic engagement platform that helps people report and engage with local community issues.
 
-**Features:** Authentication, storage and interactive maps
+| Area | Details |
+| --- | --- |
+| **Frontend** | Next.js, React, TypeScript, Tailwind CSS |
+| **Backend** | Supabase |
+| **Features** | Authentication, storage and interactive maps |
 
-**[Live Demo](https://civic-voice-coral-eta.vercel.app/)** · **[Source Code](https://github.com/rashmithayadav-26/CivicVoice)**
-
----
-
-## 🌱 Currently Learning
-
-Python, machine learning and full stack development.
+**[View Live Demo](https://civic-voice-coral-eta.vercel.app/)** · **[View Source Code](https://github.com/rashmithayadav-26/CivicVoice)**
 
 ---
 
-## 🤝 Connect With Me
+## 🛠️ Tech Stack
 
-I'm open to learning opportunities and collaboration.
+<div align="center">
 
-<!-- Add your real links, then remove these comment markers
-[LinkedIn](https://linkedin.com/in/YOUR-ID) · [Email](mailto:YOUR-EMAIL)
--->
+**Frontend**
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & Tools**
+
+![Supabase](https://img.shields.io/badge/Supabase-15803D?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0065A9?style=for-the-badge)
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- **Learning:** Python and machine learning fundamentals
+- **Building:** More full stack projects
+- **Next step:** Apply these skills to practical AI applications
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=rashmithayadav-26&theme=tokyonight&hide_border=true" alt="GitHub streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rashmithayadav-26&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
+
+</div>
