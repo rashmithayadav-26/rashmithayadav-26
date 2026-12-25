@@ -5,10 +5,8 @@
 *I build web applications that solve everyday problems,<br>and I'm growing my skills in Python and machine learning.*
 
 [![Live Project](https://img.shields.io/badge/Live_Project-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://civic-voice-coral-eta.vercel.app/)
-<!-- Add your links, then move these two lines outside the comment markers
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://linkedin.com/in/YOUR-ID)
-[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/rashmitha-yadav-8b5531400)
+[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rashmithayadav26@gmail.com)
 
 </div>
 
