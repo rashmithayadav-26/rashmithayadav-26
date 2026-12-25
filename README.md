@@ -3,7 +3,7 @@
 <img src="./banner.svg" width="100%" alt="Rashmitha Yadav, CSE (AIML) student and aspiring AI and software engineer">
 
 *I build web applications that solve everyday problems,<br>and I'm growing my skills in Python and machine learning.*
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge)](https://rashmithayadav-26.github.io)
 [![Live Project](https://img.shields.io/badge/Live_Project-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://civic-voice-coral-eta.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/rashmitha-yadav-8b5531400)
 [![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rashmithayadav26@gmail.com)
