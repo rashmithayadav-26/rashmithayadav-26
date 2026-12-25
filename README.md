@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Rashmitha Yadav GitHub Banner">
+</div>
 <div align="center">
 
 # Hi there, I'm Rashmitha Yadav! 👋
