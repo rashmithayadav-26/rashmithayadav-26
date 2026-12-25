@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="Rashmitha%20Yadav%20AI%20Developer%20Banner.png" width="100%" alt="Rashmitha Yadav banner">
-</div>
-
 <h1 align="center">Hi, I'm Rashmitha Yadav 👋</h1>
 
 <h3 align="center">CSE Student | Aspiring AI & Software Engineer</h3>
