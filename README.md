@@ -1,48 +1,51 @@
+
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Rashmitha Yadav GitHub Banner">
+  <img src="Rashmitha%20Yadav%20AI%20Developer%20Banner.png" width="100%" alt="Rashmitha Yadav GitHub Banner">
 </div>
-<div align="center">
 
-# Hi there, I'm Rashmitha Yadav! 👋
+<h1 align="center">Hi there, I'm Rashmitha Yadav! 👋</h1>
 
-### AI & ML Enthusiast | Python Developer | Full Stack Developer
+<h3 align="center">CSE Student | Aspiring AI & Software Engineer | Python Developer</h3>
 
-<p>
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+with+Python;Creating+Full+Stack+Applications" />
 </p>
-
-</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🌱 I'm exploring **Artificial Intelligence and Machine Learning**.
-- 🐍 I'm developing my skills in **Python**.
-- 💻 Interested in **Full Stack Web Development**.
-- 🚀 I enjoy building projects that solve real-world problems.
-- 🎯 My goal is to become a skilled AI & ML and Full Stack Developer.
+- 🎓 Computer Science Engineering Student.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🐍 Learning and building with Python.
+- 💻 Exploring Full Stack Development.
+- 🚀 Passionate about building meaningful real-world projects.
+- 🌱 Always learning, building and growing.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-### Frontend Development
+**Frontend Development**
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
 </p>
 
-### Backend & Database
+**Backend & Database**
+
 <p>
   <img src="https://skillicons.dev/icons?i=supabase" />
 </p>
 
-### Programming & Learning
+**Programming Languages**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-### Tools
+**Tools & Platforms**
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
@@ -53,14 +56,15 @@
 
 ### 🌍 CivicVoice
 
-A civic engagement platform focused on helping people report and engage with local community issues.
+A civic engagement platform designed to help people report and engage with local community issues.
 
-- **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase
-- **Features:** Authentication, storage, and interactive maps.
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **Backend:** Supabase
+- **Features:** Authentication, storage and interactive maps.
 
-🔗 [View CivicVoice on GitHub](https://github.com/rashmithayadav-26/CivicVoice)
+🔗 [GitHub Repository](https://github.com/rashmithayadav-26/CivicVoice)
 
-🌐 [Visit Live Demo](https://civic-voice-coral-eta.vercel.app/)
+🌐 [Live Demo](https://civic-voice-coral-eta.vercel.app/)
 
 ---
 
@@ -78,28 +82,32 @@ A civic engagement platform focused on helping people report and engage with loc
 
 ---
 
-## 🎯 2026 Learning Goals
+## 🎯 My Learning Goals
 
 - [ ] Strengthen Python programming.
 - [ ] Learn Machine Learning fundamentals.
 - [ ] Explore Artificial Intelligence applications.
 - [ ] Build more Full Stack projects.
-- [ ] Develop and publish practical projects.
+- [ ] Develop practical real-world applications.
 
 ---
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/rashmithayadav-26">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## 🤝 Connect With Me
 
 <div align="center">
 
-### ✨ "Learning every day, building every day, growing every day."
+<a href="https://github.com/rashmithayadav-26">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-⭐ Thanks for visiting my profile!
+</div>
+
+---
+
+<div align="center">
+
+### ✨ "Dream. Learn. Build. Innovate."
+
+Thanks for visiting my profile! 💜
 
 </div>
