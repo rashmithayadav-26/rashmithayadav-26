@@ -1,20 +1,17 @@
-<div align="center">
+![Rashmitha Yadav, CSE (AIML) student and aspiring AI and software engineer](banner.svg)
 
-<img src="./banner.svg" width="100%" alt="Rashmitha Yadav, CSE (AIML) student and aspiring AI and software engineer">
+*I build web applications that solve everyday problems,*  
+*and I'm growing my skills in Python and machine learning.*
 
-*I build web applications that solve everyday problems,<br>and I'm growing my skills in Python and machine learning.*
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge)](https://rashmithayadav-26.github.io)
 [![Live Project](https://img.shields.io/badge/Live_Project-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://civic-voice-coral-eta.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge)](https://www.linkedin.com/in/rashmitha-yadav-8b5531400)
 [![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rashmithayadav26@gmail.com)
-
-</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Studying Computer Science Engineering (AI &amp; ML)
+- 🎓 Studying Computer Science Engineering (AI & ML)
 - 💻 Building full stack web applications
 - 🤖 Exploring artificial intelligence and machine learning
 - 🤝 Open to collaborating and learning with others
@@ -39,8 +36,6 @@ A civic engagement platform that helps people report and engage with local commu
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
 **Frontend**
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -58,8 +53,6 @@ A civic engagement platform that helps people report and engage with local commu
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0065A9?style=for-the-badge)
 
-</div>
-
 ---
 
 ## 🎯 Current Goals
@@ -72,10 +65,6 @@ A civic engagement platform that helps people report and engage with local commu
 
 ## 📊 GitHub Activity
 
-<div align="center">
+![GitHub streak](https://streak-stats.demolab.com?user=rashmithayadav-26&theme=tokyonight&hide_border=true)
 
-<img src="https://streak-stats.demolab.com?user=rashmithayadav-26&theme=tokyonight&hide_border=true" alt="GitHub streak">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rashmithayadav-26&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
-
-</div>
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rashmithayadav-26&theme=tokyo-night&hide_border=true&area=true)
